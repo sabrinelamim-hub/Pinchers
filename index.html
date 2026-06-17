@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo do Pinscher - O Guia Completo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Acessível -->
+    <header>
+        <nav aria-label="Menu principal">
+            <div class="logo">🐾 PinscherAmigo</div>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Sobre com HTML Semântico -->
+        <section id="sobre" aria-labelledby="titulo-sobre">
+            <h1 id="titulo-sobre">O Pequeno Grande Pinscher</h1>
+            <p>O Pinscher é uma raça famosa pelo tamanho pequeno e pela grande personalidade. Eles são muito corajosos, ativos e leais aos seus donos!</p>
+        </section>
+
+        <!-- Seção do Simulador Interativo -->
+        <section id="simulador" aria-labelledby="titulo-simulador">
+            <h2 id="titulo-simulador">Simulador de Comportamento</h2>
+            <p>Use os botões abaixo para interagir com o Pinscher e ver como ele reage!</p>
+
+            <!-- Card com Layout Flexbox -->
+            <div class="pet-card">
+                <div class="pet-status">
+                    <p>Estado atual: <strong id="status-texto">Calmo e Observando</strong></p>
+                    <p>Contador de Latidos: <span id="contador-latidos" aria-live="polite">0</span></p>
+                </div>
+
+                <!-- Botões com foco visível para acessibilidade -->
+                <div class="botoes-acao">
+                    <button id="btn-carinho" aria-label="Dar carinho no cachorro">Dar Carinho</button>
+                    <button id="btn-estranho" aria-label="Aproximar um estranho do cachorro">Aproximar Estranho</button>
+                    <button id="btn-vento" aria-label="Fazer ventar frio no cachorro">Bater Vento</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé Ético e Acessível -->
+    <footer>
+        <p>&copy; 2026 Guia do Pinscher. Criado com respeito e amor aos animais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
